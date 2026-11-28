@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-12T05:33:18.917Z",
+  "generatedAt": "2026-11-28T07:52:05.664Z",
   "repository": "Enkianssus/awoo-connectors",
   "publicKeyId": "bilincm-connectors-2026-01",
   "connectors": {
@@ -50,21 +50,21 @@
       "id": "qqmusic",
       "name": "QQ音乐",
       "channel": "stable",
-      "version": "22.80.1",
+      "version": "22.82.1",
       "protocolVersion": 1,
       "minimumCoreVersion": "1.2.5",
       "playerVersionPolicy": "22.*",
-      "testedPlayerVersion": "22.71 / 22.76 / 22.80",
-      "publishedAt": "2026-11-12T05:33:18.917Z",
+      "testedPlayerVersion": "22.71 / 22.76 / 22.80 / 22.82",
+      "publishedAt": "2026-11-28T07:52:05.664Z",
       "package": {
         "deployment": "framework-dependent",
         "runtime": "win-x86",
         "runtimeChannel": "8.0",
-        "asset": "awoo-connector-qqmusic-22.80.1-win-x86-framework-dependent.zip",
-        "size": 6830870,
-        "sha256": "08f315142773b7555aceeb36db9cdc2955d0fdf3f041c336e250dc7a2446f5e1",
-        "signature": "yyifmSM6O6hF4LJxxMC7HZdYzp04LlFnw/q+aYnONdccvAEouxs9wgp9WlMK0jCYiKj6vnWML/lNkc5d0e/wDA==",
-        "downloadUrl": "https://app.enkianss.us/connectors/v2/download/qqmusic/22.80.1/awoo-connector-qqmusic-22.80.1-win-x86-framework-dependent.zip"
+        "asset": "awoo-connector-qqmusic-22.82.1-win-x86-framework-dependent.zip",
+        "size": 6831799,
+        "sha256": "f84ff1031d46bf9d0521a4ffa4b39dd511d1475de4e221b64ec107c53aee7228",
+        "signature": "hj/+rLN9SAbvnbH/rqdiWZXwQoaYvTmQaEiX3A2rz214eGsWeIsZ88nLCtCa9hW+PE5R/MnIQVYzUgBUHP9wAQ==",
+        "downloadUrl": "https://app.enkianss.us/connectors/v2/download/qqmusic/22.82.1/awoo-connector-qqmusic-22.82.1-win-x86-framework-dependent.zip"
       }
     },
     "folia": {
