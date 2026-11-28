@@ -23,6 +23,15 @@ older cores or connectors. NetEase `3.1.37.205354.7` advertises
 `snapshot-events-v1`; a new core subscribes with `subscribe` and receives exact
 snapshot event envelopes, while an older core continues to use `probe`.
 
+QQ Music connector 22.82.1 and profile pack 1.6.0 add the exact
+`QQMusic2282.23.32.21` build through the existing schema 2 calling contract,
+retaining QQ 22.71, 22.76 and 22.80 profiles. The connector includes the new
+profile; the signed profile pack also supports existing 22.76.1 and 22.80.1
+connectors. The minimum core remains 1.2.5, so this compatibility update does
+not require another core release. A connector branch change requires manual
+confirmation; reconnect after installing an updated profile directory.
+Unknown fingerprints and calling conventions remain unsupported.
+
 QQ Music connector 22.80.1 bundles the reviewed `QQMusic2280.02.25.56` profile
 from profile pack 1.5.0, retaining QQ 22.71 and 22.76 support. Native compatibility
 checks can use this bundled profile without downloading a separate profile pack;

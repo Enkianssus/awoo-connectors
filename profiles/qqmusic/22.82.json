@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 2,
+  "fileVersion": "22.82",
+  "clientSha256": "8BC22169F737BF57554D1D74549EBBDBF7198D3D6EDA8225004A033A755DFFEE",
+  "commonSha256": "AE989987949FE9A9EABE6F664D3175109ECD3E3171C86122CDCEC71B972A4EFC",
+  "apiSha256": "0F891469E38D7C29FF82BD53406808A95D834F90802393F06E1CF1B76B204783",
+  "abiContract": "qqmusic-addsongs-cstring-v1",
+  "transportContract": "type4-songid-v1",
+  "stringManagerGetterRva": "0x0002B5F0",
+  "singleSongPlayDispatchRva": "0x004E2684",
+  "expectedPlayDispatchBytes": "E8 D7 90 16 00",
+  "getCatManagerRva": "0x0000F18A",
+  "getQqUinExRva": "0x0002E2B4",
+  "songItemConstructorRva": "0x0004BAE0",
+  "songItemDestructorRva": "0x0004B620",
+  "addSongsRva": "0x004943A0",
+  "hiddenCategoryIdRva": "0x00CBA1EC",
+  "getListRootRva": "0x0066E270",
+  "getListHelperRva": "0x0066E3D0",
+  "getCategoryCountRva": "0x00544A10",
+  "songItemSize": "0xA0",
+  "evidence": "2026-11-27: QQMusic2282.23.32.21 exact-file static calibration. All 31 saved 22.80 client windows normalize identically, including complete AddSongs, SongItem lifecycle, CString manager and receiver chain; 18 Type4 API windows retain exact byte hashes and 42 instruction witnesses pass. Actual Common IID, CatMgr COM map/public slots, native CString ownership and list-helper branch targets were checked independently. This metadata does not claim live execution. See docs/QQMUSIC_22_82_VALIDATION.md for scope and runtime acceptance."
+}

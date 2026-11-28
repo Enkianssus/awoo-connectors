@@ -41,7 +41,7 @@ for (const [entry, prefix] of [[current, 'bilincm'], [current.awooPackage, 'awoo
 for (const version of ['1.2.1', '1.3.0']) assert.deepEqual(profileReleaseMetadata(version), {
   schemaVersion: 1, catalogKey: 'qqmusic', minimumConnectorVersion: '22.51.1'
 });
-for (const version of ['1.4.0', '1.4.1', '1.5.0']) assert.deepEqual(profileReleaseMetadata(version), {
+for (const version of ['1.4.0', '1.4.1', '1.5.0', '1.6.0']) assert.deepEqual(profileReleaseMetadata(version), {
   schemaVersion: 2, catalogKey: 'qqmusicV2', minimumConnectorVersion: '22.76.1'
 });
 for (const version of ['1.4', '1.4.0-beta', '1.04.0', 'one']) assert.throws(() => profileReleaseMetadata(version));
@@ -69,9 +69,9 @@ for (const [entry, prefix] of [[next, 'bilincm'], [next.awooPackage, 'awoo']]) {
   assert.equal(entry.signature, Buffer.alloc(64, 17).toString('base64'));
   assert.equal(entry.downloadUrl, `https://app.enkianss.us/connectors/v1/profiles/qqmusic/download/1.4.0/${asset}`);
 }
-const future = updateProfileCatalog(updated, args('1.5.0'));
+const future = updateProfileCatalog(updated, args('1.6.0'));
 assert.deepEqual(future.profiles.qqmusic, legacy);
-assert.equal(future.profiles.qqmusicV2.version, '1.5.0');
+assert.equal(future.profiles.qqmusicV2.version, '1.6.0');
 assert.equal(future.profiles.qqmusicV2.schemaVersion, 2);
 assert.equal(future.profiles.qqmusicV2.minimumConnectorVersion, '22.76.1');
 const oldGeneration = updateProfileCatalog({ ...original, profiles: {} }, args('1.3.0'));
@@ -91,7 +91,7 @@ for (const [index, value] of [[1, '../bad.zip'], [2, 'bad-hash'], [3, 'AAAA'], [
 
 const packDirectory = path.join(repository, 'profiles', 'qqmusic');
 const result = validateProfilePack(packDirectory, 2);
-for (const version of ['22.22', '22.41', '22.51', '22.52', '22.60', '22.61', '22.71', '22.76', '22.80']) {
+for (const version of ['22.22', '22.41', '22.51', '22.52', '22.60', '22.61', '22.71', '22.76', '22.80', '22.82']) {
   assert.ok(result.fileVersions.includes(version), `full profile pack retains ${version}`);
 }
 const profile = JSON.parse(fs.readFileSync(path.join(packDirectory, '22.76.json'), 'utf8'));
@@ -117,6 +117,7 @@ assert.match(workflow, /minimum_connector_version=/);
 assert.match(workflow, /schema_version=/);
 assert.match(workflow, /github\.ref_name != 'qqmusic-profiles-v1\.4\.0'/);
 assert.match(workflow, /github\.ref_name != 'qqmusic-profiles-v1\.5\.0'/);
+assert.match(workflow, /github\.ref_name != 'qqmusic-profiles-v1\.6\.0'/);
 assert.match(workflow, /awoo-qqmusic-profiles-\$version\.zip/);
 assert.match(workflow, /bilincm-qqmusic-profiles-\$version\.zip/);
 assert.match(workflow, /git add qqmusic-profile-catalog\.json/);
@@ -136,16 +137,16 @@ try {
   assert.throws(() => validateProfilePack(isolatedPack, 2), SyntaxError);
   const filename = path.join(directory, 'qqmusic-profile-catalog.json');
   fs.writeFileSync(filename, JSON.stringify(original));
-  const generated = spawnSync(process.execPath, [path.join(repository, 'scripts/update-profile-catalog.mjs'), ...args('1.5.0')],
+  const generated = spawnSync(process.execPath, [path.join(repository, 'scripts/update-profile-catalog.mjs'), ...args('1.6.0')],
     { cwd: directory, encoding: 'utf8' });
   assert.equal(generated.status, 0, generated.stderr || generated.stdout);
   const catalog = JSON.parse(fs.readFileSync(filename, 'utf8'));
   assert.deepEqual(catalog.profiles.qqmusic, legacy);
-  assert.equal(catalog.profiles.qqmusicV2.version, '1.5.0');
+  assert.equal(catalog.profiles.qqmusicV2.version, '1.6.0');
   assert.equal(catalog.profiles.qqmusicV2.schemaVersion, 2);
   assert.equal(catalog.profiles.qqmusicV2.minimumConnectorVersion, '22.76.1');
   const beforeInvalid = fs.readFileSync(filename);
-  const failed = spawnSync(process.execPath, [path.join(repository, 'scripts/update-profile-catalog.mjs'), ...args('1.5.0').with(2, 'bad')],
+  const failed = spawnSync(process.execPath, [path.join(repository, 'scripts/update-profile-catalog.mjs'), ...args('1.6.0').with(2, 'bad')],
     { cwd: directory, encoding: 'utf8' });
   assert.notEqual(failed.status, 0);
   assert.deepEqual(fs.readFileSync(filename), beforeInvalid, 'validation failure must leave the catalog intact');

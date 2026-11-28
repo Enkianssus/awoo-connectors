@@ -77,7 +77,8 @@ const usesQqWebContract = connectorId === 'qqmusic'
 // explicit branch metadata so publishing a new branch cannot rewrite old ones.
 const qqProfileBranches = {
   '22.76': '22.71 / 22.76',
-  '22.80': '22.71 / 22.76 / 22.80'
+  '22.80': '22.71 / 22.76 / 22.80',
+  '22.82': '22.71 / 22.76 / 22.80 / 22.82'
 };
 const qqProfileTestedVersions = connectorId === 'qqmusic'
   ? qqProfileBranches[version.split('.').slice(0, 2).join('.')]
