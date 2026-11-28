@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-07T10:46:11.785Z",
+  "generatedAt": "2026-11-28T07:54:32.127Z",
   "repository": "Enkianssus/awoo-connectors",
   "publicKeyId": "bilincm-connectors-2026-01",
   "profiles": {
@@ -25,21 +25,21 @@
     },
     "qqmusicV2": {
       "id": "qqmusic",
-      "version": "1.5.0",
+      "version": "1.6.0",
       "schemaVersion": 2,
       "minimumConnectorVersion": "22.76.1",
-      "asset": "bilincm-qqmusic-profiles-1.5.0.zip",
-      "size": 6185,
-      "sha256": "46bb38576aa5c43e915e7984af720a40eec80b52f99d5559456f0d7e24f9e8fb",
-      "signature": "oUIoyZ7HCXjah0eHlcMYAye0WO89wmT8Ih/E0RFE0a0C/DSkv75NQhbI2exHaT/ObyBEU+ejL5K/j+LVdaB2CA==",
-      "downloadUrl": "https://app.enkianss.us/connectors/v1/profiles/qqmusic/download/1.5.0/bilincm-qqmusic-profiles-1.5.0.zip",
-      "publishedAt": "2026-11-07T10:46:11.785Z",
+      "asset": "bilincm-qqmusic-profiles-1.6.0.zip",
+      "size": 7119,
+      "sha256": "e5f38756d25315ea05c9896adeb1db478b4b39e39ef3ae2c2d67c28061efb474",
+      "signature": "HkLZb4oerfTd4aNV7AaVMf04pDZ8nfpQOp5772tdzPKNqk5z6kv9H+LvQX/B1qcvu/d4c+OYuW8GEFM5vnCkCQ==",
+      "downloadUrl": "https://app.enkianss.us/connectors/v1/profiles/qqmusic/download/1.6.0/bilincm-qqmusic-profiles-1.6.0.zip",
+      "publishedAt": "2026-11-28T07:54:32.127Z",
       "awooPackage": {
-        "asset": "awoo-qqmusic-profiles-1.5.0.zip",
-        "size": 6185,
-        "sha256": "46bb38576aa5c43e915e7984af720a40eec80b52f99d5559456f0d7e24f9e8fb",
-        "signature": "oUIoyZ7HCXjah0eHlcMYAye0WO89wmT8Ih/E0RFE0a0C/DSkv75NQhbI2exHaT/ObyBEU+ejL5K/j+LVdaB2CA==",
-        "downloadUrl": "https://app.enkianss.us/connectors/v1/profiles/qqmusic/download/1.5.0/awoo-qqmusic-profiles-1.5.0.zip"
+        "asset": "awoo-qqmusic-profiles-1.6.0.zip",
+        "size": 7119,
+        "sha256": "e5f38756d25315ea05c9896adeb1db478b4b39e39ef3ae2c2d67c28061efb474",
+        "signature": "HkLZb4oerfTd4aNV7AaVMf04pDZ8nfpQOp5772tdzPKNqk5z6kv9H+LvQX/B1qcvu/d4c+OYuW8GEFM5vnCkCQ==",
+        "downloadUrl": "https://app.enkianss.us/connectors/v1/profiles/qqmusic/download/1.6.0/awoo-qqmusic-profiles-1.6.0.zip"
       }
     }
   }
